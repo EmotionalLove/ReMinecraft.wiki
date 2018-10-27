@@ -12,7 +12,7 @@ Next, open up your Command prompt or terminal and `cd` to the directory you put 
 
 ![Example](http://someonelove.me/content/ibFeKqKnrcO_nicememe.8CSLjZm62kXq1S5vpay.png)
 
-Then, type `java -Xmx256M -jar RE_Minecraft.jar` into it, it should try to launch RE:Minecraft. It'll most likely crash after generating the configuration and trying to log into Mojang.
+Then, type `java -Xmx256M -jar RE_Minecraft.jar` into it, it should try to launch RE:Minecraft. After it generates the config, it'll ask you to log into Minecraft. You'll only have to do so once, unless they become invalid later.
 
 ![Example](http://someonelove.me/content/ioVoAtZZEYX_nicememe.p2zcps0fYaQH11PGB4J.png)
 
