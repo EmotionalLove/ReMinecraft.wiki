@@ -45,3 +45,13 @@ To get started, put your minecraft login into `mojangEmail` and `mojangPassword`
 After that, give `java -Xmx256M -jar RE_Minecraft.jar` a whirl again and it should work, given that your minecraft credentials were totally valid and the server IP you inserted exists.
 
 # Connecting
+
+If your IP is set to "0.0.0.0" or "127.0.0.1", open Minecraft and connect to "127.0.0.1"
+
+![Example](http://someonelove.me/content/ibH2ObSqDVG_nicememe.OY2rjcxemz8SdR7LqSw.png)
+
+If your IP is set otherwise, connect to that IP.
+
+Connecting to the server is the same as connecting to any other Minecraft server
+
+![Ur done!](http://someonelove.me/content/i2tLWrBbDTz_2018-10-27_10.04.52.png)
