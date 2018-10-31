@@ -14,8 +14,6 @@ Next, open up your Command prompt or terminal and `cd` to the directory you put 
 
 Then, type `java -Xmx256M -jar RE_Minecraft.jar` into it, it should try to launch RE:Minecraft. After it generates the config, it'll ask you to log into Minecraft. You'll only have to do so once, unless they become invalid later.
 
-![Example](http://someonelove.me/content/ioVoAtZZEYX_nicememe.p2zcps0fYaQH11PGB4J.png)
-
 ---
 
 Next, open the ReMinecraft.yml file with a basic text editor of your choice, like wordpad or TextEdit
